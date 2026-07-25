@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is Python?",
+        "answer": "Python is a programming language."
+    },
+    {
+        "question": "What is FastAPI?",
+        "answer": "FastAPI is a modern Python web framework."
+    },
+    {
+        "question": "What is JSON?",
+        "answer": "JSON is a lightweight data format."
+    },
+    {
+        "question": "What is API?",
+        "answer": "API allows applications to communicate."
+    },
+    {
+        "question": "What is Ollama?",
+        "answer": "Ollama helps run LLMs locally."
+    }
+]
